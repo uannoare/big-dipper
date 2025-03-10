@@ -536,3 +536,4 @@
 2025-06-16 04:33:47 optimize function
 2025-04-17 17:40:50 fix misconfiguration
 2025-11-12 20:52:57 hotfix applied
+2025-03-10 18:25:33 patch memory leak
