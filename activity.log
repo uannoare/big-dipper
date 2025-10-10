@@ -525,3 +525,4 @@
 2025-01-28 08:53:04 remove unused code
 2025-07-18 01:49:27 update build script
 2025-04-07 10:12:10 restructure modules
+2025-10-10 10:34:03 better error handling
