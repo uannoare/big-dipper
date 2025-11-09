@@ -660,3 +660,4 @@
 2025-02-10 04:11:34 clean project structure
 2025-10-12 01:51:24 add integration tests
 2025-12-08 10:21:51 adjust error messages
+2025-11-09 19:49:29 fix docker build
